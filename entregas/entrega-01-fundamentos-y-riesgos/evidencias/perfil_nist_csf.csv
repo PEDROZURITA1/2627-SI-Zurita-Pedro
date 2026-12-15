@@ -1,0 +1,7 @@
+﻿Función;Código;Actual;Objetivo;Brecha;Acción
+Gobernar (GV);GV;1.6;4.0;Sin política formal, sin roles de seguridad ni estrategia de riesgo aprobada.;Aprobar política, asignar oficial de seguridad y definir apetito de riesgo.
+Identificar (ID);ID;2.0;4.0;Inventario parcial, sin evaluación de riesgos periódica ni registro de requisitos legales.;Formalizar inventario, evaluación anual de riesgos y registro legal.
+Proteger (PR);PR;2.2;4.0;Controles básicos presentes (antivirus, respaldo, MFA en nube) con brechas en identidad y red.;MFA ubicuo, segmentación, EDR, respaldo inmutable y gestión de parches.
+Detectar (DE);DE;1.1;3.5;Casi sin monitoreo: registros dispersos y revisión solo reactiva.;Registro centralizado, alertas y revisión periódica de eventos.
+Responder (RS);RS;0.9;3.5;"Sin plan ni roles de respuesta; los incidentes se atienden informalmente.";Plan de respuesta, roles, contacto con autoridades y lecciones aprendidas.
+Recuperar (RC);RC;1.2;3.5;Respaldo existe, pero nunca se probó una restauración completa.;Ensayos semestrales, RTO/RPO definidos y sitio alterno.
