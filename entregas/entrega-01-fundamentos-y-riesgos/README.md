@@ -17,7 +17,7 @@
 | `documento/Informe_Entrega01_CMIAS.docx` | Versión editable del informe. |
 | `presentacion/Presentacion_Entrega01_CMIAS.pdf` | 18 diapositivas en 16:9, listas para exponer. |
 | `presentacion/Presentacion_Entrega01_CMIAS.pptx` | Versión editable; las notas del orador contienen la narración del video. |
-| `guion-video/Guion_Video_Entrega01.pdf` | Guion cronometrado de 6:30, con resumen de tiempos e indicaciones de pantalla. |
+| `guion-video/Guion_Video_Entrega01.pdf` | Guion cronometrado con resumen de tiempos e indicaciones de pantalla. |
 | `guion-video/Guion_Video_Entrega01.md` | Misma versión en Markdown para editar o leer en el repositorio. |
 | `evidencias/diagrama_entorno_tecnologico.png` | Diagrama del entorno en tamaño de lectura (Figura 2 y Anexo A). |
 | `evidencias/diagrama_entorno_tecnologico.svg` | Diagrama vectorial. |
