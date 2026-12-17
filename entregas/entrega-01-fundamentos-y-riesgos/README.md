@@ -7,13 +7,7 @@
 
 ## Video de la entrega
 
-> **Pendiente de grabación.** Duración prevista: 6:30, según el guion cronometrado de esta carpeta.
->
-> Cuando el video esté subido a OneDrive o Teams con permiso de visualización para cualquier persona con el enlace, reemplaza esta línea por la URL:
->
-> `https://[enlace-del-video]`
-
-El video no se sube a GitHub. Una vez publicado, el enlace debe abrir sin iniciar sesión.
+> https://drive.google.com/file/d/1P8HXMR7vTq9k-yHtMzHn3pjZ5CgP6e9d/view?usp=drive_link
 
 ## Índice de la carpeta
 
